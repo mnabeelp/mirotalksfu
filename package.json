@@ -82,7 +82,7 @@
         "js-yaml": "^4.1.1",
         "jsdom": "^27.2.0",
         "jsonwebtoken": "^9.0.3",
-        "mediasoup": "3.19.13",
+        "mediasoup": "3.33.0",
         "mediasoup-client": "3.18.1",
         "mime-types": "^3.0.2",
         "nodemailer": "^7.0.11",
